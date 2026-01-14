@@ -1,0 +1,64 @@
+/* Basic page layout */
+:root{
+  --bg: #f6f8fa;
+  --accent: #3498db;
+  --text: #222;
+}
+html,body{
+  height:100%;
+  margin:0;
+  font-family:Segoe UI, Roboto, "Helvetica Neue", Arial, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+.container{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:1rem;
+  padding:2rem;
+  box-sizing:border-box;
+}
+h1{
+  margin:0 0 .5rem 0;
+  font-size:1.6rem;
+}
+#color-box{
+  width:280px;
+  height:160px;
+  background:var(--accent);
+  border-radius:8px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.08);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+  font-weight:600;
+  font-size:1.1rem;
+  user-select:none;
+}
+#change-color-btn{
+  background:transparent;
+  border:2px solid var(--accent);
+  color:var(--accent);
+  padding:.6rem 1rem;
+  border-radius:6px;
+  cursor:pointer;
+  font-weight:600;
+  transition:all .15s ease;
+}
+#change-color-btn:hover{
+  background:var(--accent);
+  color:white;
+}
+.hint{
+  margin:0;
+  color:#666;
+  font-size:.9rem;
+}
+/* Make responsive */
+@media (max-width:420px){
+  #color-box{ width:90vw; height:140px}
+}
